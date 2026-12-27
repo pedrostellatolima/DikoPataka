@@ -6,14 +6,14 @@
 # Endereços do WordPress antigo que o Google ainda conhece.
 # O 301 leva a visita e a relevância para a página equivalente.
 # /bercario/ e /nossa-jornada/ mantiveram o mesmo endereço.
+# /loja/, /produto/ e /categoria-produto/ não têm equivalente: ficam em 404
+# de propósito, para o Google tirar do índice.
 /contato                             /#contato            301
 /contato/                            /#contato            301
+/wp-content/uploads/2025/10/Saiba-Mais-Skies-Learning-by-Red-Balloon.pdf  /ingles/  301
 /educacao-intanftil                  /educacao-infantil/  301
 /educacao-intanftil/                 /educacao-infantil/  301
-/loja                                /                    301
 /wp-sitemap.xml                      /sitemap.xml         301
 /sitemap_index.xml                   /sitemap.xml         301
 /diko-pataka-atividades-internas/*   /educacao-infantil/  301
 /diko-pataka-eventos/*               /nossa-jornada/      301
-/loja/*                              /                    301
-/produto/*                           /                    301
