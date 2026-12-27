@@ -3,16 +3,16 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://dikopataka.com.br/</loc>
-    <lastmod>2026-10-19</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://dikopataka.com.br/og-diko.jpg</image:loc>
-      <image:title>Diko Pataka — berçário e educação infantil no Brooklin, São Paulo</image:title>
+      <image:title>Diko Pataka, berçário e educação infantil no Brooklin, São Paulo</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dikopataka.com.br/logo-redondo.png</image:loc>
-      <image:title>Logo Diko Pataka — Berçário e Educação Infantil</image:title>
+      <image:title>Logo Diko Pataka, Berçário e Educação Infantil</image:title>
     </image:image>
     <image:image>
       <image:loc>https://dikopataka.com.br/fotos-site/fundadoras.jpg</image:loc>
@@ -32,7 +32,119 @@
     </image:image>
     <image:image>
       <image:loc>https://dikopataka.com.br/fotos-site/bercario-bebes.jpg</image:loc>
-      <image:title>Unidade Baby da Diko Pataka — berçário a partir de 4 meses</image:title>
+      <image:title>Unidade Baby da Diko Pataka, berçário a partir de 4 meses</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dikopataka.com.br/bercario/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/bercario-bebes.jpg</image:loc>
+      <image:title>Dois bebês em uma sala clara da Unidade Baby, entre móbiles coloridos de crochê</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-descanso.jpg</image:loc>
+      <image:title>Educadora segurando a mão de uma criança deitada no colchão, na hora do descanso</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/cozinha-chef.jpg</image:loc>
+      <image:title>Chef da Diko Pataka cozinhando enquanto crianças de touca acompanham o preparo</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-quintal.jpg</image:loc>
+      <image:title>Crianças de capa de chuva brincando com pneus coloridos no quintal da escola</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dikopataka.com.br/educacao-infantil/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-saida.jpg</image:loc>
+      <image:title>Duas crianças rindo com as mãos na massa durante uma atividade</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/maos-mesa-luz.jpg</image:loc>
+      <image:title>Mãos de crianças explorando texturas na mesa de luz</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/jogo-bingo.jpg</image:loc>
+      <image:title>Crianças jogando bingo e marcando as cartelas com feijões</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/mural-conversa.jpg</image:loc>
+      <image:title>Duas crianças conversando diante de um mural com bandeiras e textos</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-acolhida.jpg</image:loc>
+      <image:title>Crianças chegando pelo corredor da escola com suas mochilas</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/ambiente-provocador.jpg</image:loc>
+      <image:title>Sala preparada com latas e materiais dispostos sobre um tapete de crochê</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/cozinha-chef.jpg</image:loc>
+      <image:title>Chef servindo o almoço na cozinha da escola com as crianças em volta</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-descanso.jpg</image:loc>
+      <image:title>Educadora acomodando uma criança no colchão para o descanso</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-quintal.jpg</image:loc>
+      <image:title>Crianças de capa de chuva brincando com pneus coloridos no quintal</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/roda-sala.jpg</image:loc>
+      <image:title>Famílias e educadoras reunidas na sala junto com as crianças</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/dia-almoco.jpg</image:loc>
+      <image:title>Criança ralando cenoura em uma atividade de culinária</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dikopataka.com.br/ingles/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/ingles-roda.jpg</image:loc>
+      <image:title>Educador do Skies Learning by Red Balloon em roda com as crianças, todos sentados no chão</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/ingles-quintal.jpg</image:loc>
+      <image:title>Educador do programa de inglês pintando a mão de uma criança no quintal da Diko Pataka</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/ingles-pintura.jpg</image:loc>
+      <image:title>Educadora do Skies Learning by Red Balloon ao lado de uma criança que pinta com tinta azul</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://dikopataka.com.br/nossa-jornada/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/turma-antiga.jpg</image:loc>
+      <image:title>Retrato antigo de uma turma inteira da Diko Pataka reunida no pátio</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/fundadoras.jpg</image:loc>
+      <image:title>Silvia Stellato e Ângela Hitomi, fundadoras da Diko Pataka, sorrindo lado a lado</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/quadra-ombros.jpg</image:loc>
+      <image:title>Criança sorrindo nos ombros do pai, na quadra da Diko Pataka</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://dikopataka.com.br/fotos-site/jabuticabeira.jpg</image:loc>
+      <image:title>Jabuticabeira carregada de frutos ainda verdes na Diko Pataka</image:title>
     </image:image>
   </url>
 </urlset>

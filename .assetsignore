@@ -5,3 +5,7 @@ wrangler.jsonc
 _headers
 em-construcao.html.bak
 _redirects
+.git
+.DS_Store
+.wrangler
+.claude

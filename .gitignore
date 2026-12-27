@@ -12,3 +12,4 @@
 *.psd
 *.ai
 *.aep
+.wrangler/

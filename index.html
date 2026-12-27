@@ -13,8 +13,8 @@
   <!-- Geo / Local SEO -->
   <meta name="geo.region" content="BR-SP" />
   <meta name="geo.placename" content="Brooklin, São Paulo" />
-  <meta name="geo.position" content="-23.6139;-46.6968" />
-  <meta name="ICBM" content="-23.6139, -46.6968" />
+  <meta name="geo.position" content="-23.6131501;-46.6813195" />
+  <meta name="ICBM" content="-23.6131501, -46.6813195" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -45,7 +45,7 @@
         "name": "Diko Pataka",
         "alternateName": "Diko Pataka Berçário e Educação Infantil",
         "slogan": "Lugar de criança feliz",
-        "description": "Escola de educação infantil e berçário no Brooklin, São Paulo, há 43 anos. Programa bilíngue Skies Learning by Red Balloon todos os dias dentro da grade, 2.000 m² de espaço para crianças de 0 a 6 anos, cozinha própria com nutricionistas e escola associada ao PEA Unesco.",
+        "description": "Escola de educação infantil e berçário no Brooklin, São Paulo, há 43 anos. Programa bilíngue Skies Learning by Red Balloon todos os dias dentro da grade, 2.000 m² de espaço para crianças a partir de 4 meses até 6 anos, cozinha própria com nutricionistas e escola associada ao PEA Unesco.",
         "url": "https://dikopataka.com.br",
         "telephone": "+55-11-97471-7114",
         "email": "dikopataka.secretaria@gmail.com",
@@ -61,7 +61,7 @@
           "addressCountry": "BR"
         },
         "areaServed": ["Brooklin", "Campo Belo", "Itaim Bibi", "Moema", "Vila Olímpia", "São Paulo"],
-        "geo": { "@type": "GeoCoordinates", "latitude": -23.6139, "longitude": -46.6968 },
+        "geo": { "@type": "GeoCoordinates", "latitude": -23.6131501, "longitude": -46.6813195 },
         "hasMap": "https://www.google.com/maps/search/?api=1&query=Rua+Indiana+276+Brooklin+S%C3%A3o+Paulo",
         "openingHoursSpecification": [{
           "@type": "OpeningHoursSpecification",
@@ -69,21 +69,25 @@
           "opens": "07:00", "closes": "19:00"
         }],
         "priceRange": "$$",
-        "sameAs": ["https://www.instagram.com/dikopataka"],
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "5.0",
-          "reviewCount": "3",
-          "bestRating": "5"
-        },
-        "review": [
-          {
-            "@type": "Review",
-            "author": { "@type": "Person", "name": "Marcella Bondioli" },
-            "reviewRating": { "@type": "Rating", "ratingValue": "5" },
-            "reviewBody": "Que equipe, que escola! Meu agradecimento especial a cada profissional que cuidou do meu filho. Cada dia agradeço mais por ter o privilégio de sermos Diko."
+        "sameAs": [
+          "https://www.instagram.com/dikopataka",
+          "https://www.facebook.com/dikopataka/"
+        ],
+        "department": {
+          "@type": "ChildCare",
+          "@id": "https://dikopataka.com.br/bercario/#unidade-baby",
+          "name": "Diko Pataka Unidade Baby",
+          "url": "https://dikopataka.com.br/bercario/",
+          "telephone": "+55-11-97471-7114",
+          "image": "https://dikopataka.com.br/fotos-site/bercario-bebes.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Rua Indiana, 238",
+            "addressLocality": "São Paulo",
+            "addressRegion": "SP",
+            "addressCountry": "BR"
           }
-        ]
+        }
       },
       {
         "@type": "WebSite",
@@ -92,15 +96,6 @@
         "name": "Diko Pataka",
         "inLanguage": "pt-BR",
         "publisher": { "@id": "https://dikopataka.com.br/#escola" }
-      },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://dikopataka.com.br/" },
-          { "@type": "ListItem", "position": 2, "name": "Educação Infantil", "item": "https://dikopataka.com.br/#educacao" },
-          { "@type": "ListItem", "position": 3, "name": "Berçário", "item": "https://dikopataka.com.br/#bercario" },
-          { "@type": "ListItem", "position": 4, "name": "Contato", "item": "https://dikopataka.com.br/#contato" }
-        ]
       },
       {
         "@type": "FAQPage",
@@ -119,7 +114,7 @@
           {
             "@type": "Question",
             "name": "Como funciona o inglês na Diko Pataka?",
-            "acceptedAnswer": { "@type": "Answer", "text": "O inglês faz parte da grade e acontece todos os dias, de segunda a sexta. A equipe do Skies Learning by Red Balloon está na escola diariamente, dentro da rotina das crianças, através do programa bilíngue Skies Learning by Red Balloon. Não é curso extra nem aula à parte: está incluído na mensalidade." }
+            "acceptedAnswer": { "@type": "Answer", "text": "O inglês faz parte da grade e acontece todos os dias, de segunda a sexta. A equipe do programa bilíngue Skies Learning by Red Balloon está na escola diariamente, dentro da rotina das crianças. Não é curso extra nem aula à parte: está incluído na mensalidade." }
           },
           {
             "@type": "Question",
@@ -138,8 +133,8 @@
           },
           {
             "@type": "Question",
-            "name": "Onde fica a Baby Diko?",
-            "acceptedAnswer": { "@type": "Answer", "text": "A Unidade Baby fica na Rua Indiana, 210, no Brooklin, pertinho da escola, e é dedicada exclusivamente aos bebês a partir de 4 meses." }
+            "name": "Onde fica a Unidade Baby?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A Unidade Baby fica na Rua Indiana, 238, no Brooklin, pertinho da escola, e é dedicada exclusivamente aos bebês a partir de 4 meses." }
           },
           {
             "@type": "Question",
@@ -155,6 +150,7 @@
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
   <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
 
+  <link rel="preload" as="image" href="hero-poster.jpg" fetchpriority="high" />
   <link rel="icon" type="image/png" href="logo-redondo.png" />
   <link rel="apple-touch-icon" href="logo-redondo.png" />
 
@@ -770,6 +766,9 @@
       font-weight:800; transform:rotate(-1deg);
       box-shadow:0 10px 30px rgba(255,198,13,.3);
     }
+    .mais { margin-top:30px; }
+    .mais-linha { text-align:center; margin:-44px 0 72px; }
+    .mais-linha .mais { margin-top:0; }
     .age b { font-family:var(--f-disp); font-size:1.2rem; font-weight:900; }
     .ber-feats { display:flex; flex-direction:column; gap:12px; }
     .bf {
@@ -1262,10 +1261,10 @@
 
   <!-- MOBILE MENU -->
   <nav class="mob-menu" id="mobMenu" role="dialog" aria-label="Menu principal">
-    <a href="#ingles" onclick="closeMob()"><span class="mm-num">01</span>Inglês todo dia</a>
-    <a href="#jornada" onclick="closeMob()"><span class="mm-num">02</span>Nossa Jornada</a>
-    <a href="#educacao" onclick="closeMob()"><span class="mm-num">03</span>Educação Infantil</a>
-    <a href="#bercario" onclick="closeMob()"><span class="mm-num">04</span>Berçário</a>
+    <a href="/ingles/" onclick="closeMob()"><span class="mm-num">01</span>Inglês todo dia</a>
+    <a href="/nossa-jornada/" onclick="closeMob()"><span class="mm-num">02</span>Nossa Jornada</a>
+    <a href="/educacao-infantil/" onclick="closeMob()"><span class="mm-num">03</span>Educação Infantil</a>
+    <a href="/bercario/" onclick="closeMob()"><span class="mm-num">04</span>Berçário</a>
     <a href="#contato" onclick="closeMob()" style="color:var(--amarelo)"><span class="mm-num">05</span>Agende uma visita</a>
   </nav>
 
@@ -1280,10 +1279,10 @@
           </span>
         </a>
         <ul class="nav-links" role="list">
-          <li><a href="#ingles">Inglês</a></li>
-          <li><a href="#jornada">Nossa Jornada</a></li>
-          <li><a href="#educacao">Educação Infantil</a></li>
-          <li><a href="#bercario">Berçário</a></li>
+          <li><a href="/ingles/">Inglês</a></li>
+          <li><a href="/nossa-jornada/">Nossa Jornada</a></li>
+          <li><a href="/educacao-infantil/">Educação Infantil</a></li>
+          <li><a href="/bercario/">Berçário</a></li>
           <li><a href="#contato">Contato</a></li>
           <li><a href="#contato" class="nav-cta">Agende uma visita</a></li>
         </ul>
@@ -1300,7 +1299,7 @@
     <section id="hero" aria-label="Bem-vindo à Diko Pataka">
       <div class="hero-bg" aria-hidden="true">
         <!-- O src entra por JS, e só onde o vídeo compensa. No celular fica o
-             poster: são 98 KB em vez de 13 MB, e como o poster é o primeiro
+             poster: são 98 KB em vez de 2 MB, e como o poster é o primeiro
              quadro em 720p, ele aparece mais nítido que o vídeo ampliado. -->
         <video muted loop playsinline preload="none" poster="hero-poster.jpg"
           data-src="diko-drone-hero.mp4"
@@ -1323,7 +1322,7 @@
           </p>
           <div class="hero-ctas rv d5">
             <a href="#contato" class="btn btn-yellow magnetic">Agende uma visita ★</a>
-            <a href="#jornada" class="btn btn-ghost magnetic">Conheça a escola</a>
+            <a href="/nossa-jornada/" class="btn btn-ghost magnetic">Conheça a escola</a>
           </div>
         </div>
       </div>
@@ -1378,19 +1377,19 @@
 
         <div class="stats rv d2">
           <div class="stat">
-            <div class="stat-n" data-target="43" data-prefix="+">0</div>
+            <div class="stat-n" data-target="43" data-prefix="+">+43</div>
             <div class="stat-l">anos de história</div>
           </div>
           <div class="stat">
-            <div class="stat-n" data-target="2000" data-suffix=" m²">0</div>
+            <div class="stat-n" data-target="2000" data-suffix=" m²">2.000<span class="stat-un"> m²</span></div>
             <div class="stat-l">de espaço dedicado</div>
           </div>
           <div class="stat">
-            <div class="stat-n" data-static="0–6">–</div>
-            <div class="stat-l">anos de idade</div>
+            <div class="stat-n" data-target="4" data-suffix=" meses">4<span class="stat-un"> meses</span></div>
+            <div class="stat-l">até 6 anos de idade</div>
           </div>
           <div class="stat">
-            <div class="stat-n" data-static="★" style="font-size:2.8rem">–</div>
+            <div class="stat-n" style="font-size:2.8rem">★</div>
             <div class="stat-l">Escola associada ao PEA Unesco</div>
           </div>
         </div>
@@ -1446,7 +1445,7 @@
             <div class="ing-item"><span class="ing-check" aria-hidden="true">✓</span><div><b>Aprender brincando</b>Músicas, histórias, jogos e movimento, sem carteira nem lição de casa.</div></div>
             <div class="ing-item"><span class="ing-check" aria-hidden="true">✓</span><div><b>55 anos de Red Balloon</b>A maior referência em inglês para crianças no Brasil, dentro da nossa rotina.</div></div>
             <div class="ing-item"><span class="ing-check" aria-hidden="true">✓</span><div><b>Sem custo extra</b>Faz parte da nossa rotina, incluído na mensalidade.</div></div>
-            <a href="#contato" class="btn btn-yellow magnetic">Quer saber mais?</a>
+            <a href="/ingles/" class="btn btn-yellow magnetic">Conheça o inglês da Diko</a>
           </div>
         </div>
 
@@ -1482,6 +1481,8 @@
               <span class="unesco-badge">PEA Unesco</span>
               <p>Somos escola associada ao PEA Unesco, comprometidas com educação de qualidade, sustentabilidade e cultura de paz.</p>
             </div>
+
+            <a href="/nossa-jornada/" class="btn btn-blue magnetic mais">Leia a nossa história</a>
           </div>
         </div>
       </div>
@@ -1557,7 +1558,7 @@
               <p>Espaços que provocam, inspiram e transformam. A curiosidade toma conta.</p></div>
             </li>
             <li class="dia-m" data-h="12">
-              <img class="dia-foto" src="fotos-site/dia-almoco-chef.jpg" alt="Chef servindo o almoço na cozinha da escola com as crianças em volta" loading="lazy" />
+              <img class="dia-foto" src="fotos-site/cozinha-chef-600.jpg" alt="Chef servindo o almoço na cozinha da escola com as crianças em volta" loading="lazy" />
               <div class="dia-txt">
               <b>12h00 · Almoço</b>
               <p>Comida de verdade da nossa cozinha, feita por quem conhece cada criança.</p></div>
@@ -1619,6 +1620,8 @@
           </article>
         </div>
 
+        <p class="mais-linha rv"><a href="/educacao-infantil/" class="btn btn-blue magnetic mais">Conheça a Educação Infantil</a></p>
+
         <div class="refs-lbl rv"><h3>Quem nos inspira</h3></div>
         <div class="refs">
           <div class="ref rv"><p class="ref-q">"A principal meta da educação é criar pessoas capazes de fazer coisas novas."</p><p class="ref-n">Jean Piaget</p></div>
@@ -1678,6 +1681,8 @@
                 </div>
               </div>
             </div>
+
+            <a href="/bercario/" class="btn btn-blue magnetic mais">Conheça o berçário</a>
           </div>
         </div>
       </div>
@@ -1752,7 +1757,7 @@
         <div class="faq-list rv d1">
           <details class="faq-item">
             <summary>A partir de qual idade a Diko Pataka atende?</summary>
-            <p>Atendemos bebês a partir de <strong>4 meses</strong> na Unidade Baby (berçário) e crianças de <strong>2 a 6 anos</strong> na Educação Infantil, no Brooklin, São Paulo.</p>
+            <p>Atendemos bebês a partir de <strong>4 meses</strong> na Unidade Baby (berçário) e crianças de <strong>2 a 6 anos</strong> na Educação Infantil, no Brooklin, São Paulo. Veja as páginas do <a href="/bercario/" style="color:var(--azul);font-weight:700;">berçário</a> e da <a href="/educacao-infantil/" style="color:var(--azul);font-weight:700;">Educação Infantil</a>.</p>
           </details>
           <details class="faq-item">
             <summary>Qual o horário de funcionamento da escola?</summary>
@@ -1760,7 +1765,7 @@
           </details>
           <details class="faq-item">
             <summary>Como funciona o inglês na Diko Pataka?</summary>
-            <p>O inglês faz parte da grade e acontece <strong>todos os dias</strong>, de segunda a sexta. A equipe do Skies Learning by Red Balloon está na escola diariamente, dentro da rotina das crianças, através do programa <strong>Skies Learning by Red Balloon</strong>. Não é curso extra nem aula à parte, e já está incluído na mensalidade.</p>
+            <p>O inglês faz parte da grade e acontece <strong>todos os dias</strong>, de segunda a sexta. A equipe do <strong>Skies Learning by Red Balloon</strong> está na escola diariamente, dentro da rotina das crianças. Não é curso extra nem aula à parte, e já está incluído na mensalidade. <a href="/ingles/" style="color:var(--azul);font-weight:700;">Saiba mais sobre o inglês</a>.</p>
           </details>
           <details class="faq-item">
             <summary>Como funciona a alimentação na escola?</summary>
@@ -1775,8 +1780,8 @@
             <p>Sim. Oferecemos <strong>ballet, circo, judô e futebol</strong> como atividades complementares.</p>
           </details>
           <details class="faq-item">
-            <summary>Onde fica a Baby Diko?</summary>
-            <p>A Unidade Baby fica na <strong>Rua Indiana, 210</strong>, pertinho da escola, e é dedicada exclusivamente aos bebês a partir de 4 meses.</p>
+            <summary>Onde fica a Unidade Baby?</summary>
+            <p>A Unidade Baby fica na <strong>Rua Indiana, 238</strong>, pertinho da escola, e é dedicada exclusivamente aos bebês a partir de 4 meses.</p>
           </details>
           <details class="faq-item">
             <summary>Como agendar uma visita à escola?</summary>
@@ -1813,7 +1818,7 @@
             <div class="con-info">
               <div class="ci">
                 <span class="ci-ic" aria-hidden="true">📍</span>
-                <div class="ci-tx"><b>Endereço</b>Rua Indiana, 276 · Brooklin, São Paulo SP</div>
+                <div class="ci-tx"><b>Endereço</b>Rua Indiana, 276 · Brooklin, São Paulo SP<br>Unidade Baby: Rua Indiana, 238</div>
               </div>
               <div class="ci">
                 <span class="ci-ic" aria-hidden="true">📱</span>
@@ -1868,10 +1873,10 @@
         <div>
           <p class="foo-h">Navegue</p>
           <ul class="foo-links">
-            <li><a href="#jornada">Nossa Jornada</a></li>
-            <li><a href="#educacao">Educação Infantil</a></li>
-            <li><a href="#bercario">Berçário</a></li>
-            <li><a href="#ingles">Inglês</a></li>
+            <li><a href="/nossa-jornada/">Nossa Jornada</a></li>
+            <li><a href="/educacao-infantil/">Educação Infantil</a></li>
+            <li><a href="/bercario/">Berçário</a></li>
+            <li><a href="/ingles/">Inglês</a></li>
             <li><a href="#alimentacao">Alimentação</a></li>
             <li><a href="#faq">Dúvidas Frequentes</a></li>
             <li><a href="#contato">Contato</a></li>
@@ -1880,9 +1885,10 @@
         <div>
           <p class="foo-h">Contato</p>
           <p class="foo-c">Rua Indiana, 276 · Brooklin<br>São Paulo, SP</p>
+          <p class="foo-c">Unidade Baby: Rua Indiana, 238</p>
           <p class="foo-c">(11) 97471-7114</p>
           <p class="foo-c"><a href="mailto:dikopataka.secretaria@gmail.com">dikopataka.secretaria@gmail.com</a></p>
-          <p class="foo-c">Seg–Sex: 07h00 às 19h00</p>
+          <p class="foo-c">Seg a Sex: 07h00 às 19h00</p>
           <div class="foo-soc">
             <a href="https://wa.me/5511974717114" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
@@ -1894,7 +1900,7 @@
         </div>
       </div>
       <div class="foo-bot">
-        <p>© 2025 Diko Pataka · Todos os direitos reservados · Brooklin, São Paulo</p>
+        <p>© <span id="ano">2026</span> Diko Pataka · Todos os direitos reservados · Brooklin, São Paulo</p>
         <p>Desde sempre. Para sempre. ★</p>
       </div>
     </div>
@@ -1932,6 +1938,9 @@
         `<i style="transform:translateX(-50%) rotate(${(i * passo).toFixed(2)}deg)">${ch}</i>`
       ).join('');
     })();
+
+    /* o rodapé acompanha a virada do ano sozinho */
+    document.getElementById('ano').textContent = new Date().getFullYear();
 
     /* Preloader */
     window.addEventListener('load', () => {
@@ -1993,7 +2002,6 @@
 
     /* Counters */
     function count(el) {
-      if (el.dataset.static) { el.textContent = el.dataset.static; return; }
       const to = +el.dataset.target, pre = el.dataset.prefix||'', suf = el.dataset.suffix||'';
       const t0 = performance.now(), dur = 1700;
       (function step(now){
@@ -2005,8 +2013,11 @@
     }
     const cObs = new IntersectionObserver(es => {
       es.forEach(e => { if (e.isIntersecting) { count(e.target); cObs.unobserve(e.target); } });
-    }, { threshold:.5 });
-    document.querySelectorAll('.stat-n').forEach(el => cObs.observe(el));
+    /* o HTML já traz o valor final. A contagem parte com o bloco ainda
+       transparente, para ninguém ver o número voltar para zero */
+    }, { threshold:0 });
+    if (!matchMedia('(prefers-reduced-motion:reduce)').matches)
+      document.querySelectorAll('.stat-n[data-target]').forEach(el => cObs.observe(el));
 
     /* Smooth anchors com offset */
     document.querySelectorAll('a[href^="#"]').forEach(a => {
@@ -2018,7 +2029,7 @@
       });
     });
 
-    /* Vídeo do hero: 13 MB só fazem sentido em tela grande e rede folgada.
+    /* Vídeo do hero: 2 MB que só fazem sentido em tela grande e rede folgada.
        Fora disso o poster segura o hero sozinho — e carrega na hora.
        Mesmo no desktop o carregamento espera o load, para nunca disputar
        banda com o que a pessoa precisa ver primeiro. */
@@ -2026,6 +2037,8 @@
     if (heroVid) {
       const rede  = navigator.connection || {};
       const vale  = matchMedia('(min-width:861px)').matches
+                 /* celular deitado passa de 861px, mas continua celular */
+                 && !matchMedia('(pointer:coarse) and (max-height:500px)').matches
                  && !matchMedia('(prefers-reduced-motion:reduce)').matches
                  && rede.saveData !== true
                  /* só 2g e slow-2g: o palpite do navegador diz "3g" com
@@ -2355,6 +2368,10 @@
       if (typeof ScrollTrigger !== 'undefined') {
         ScrollTrigger.sort();
         ScrollTrigger.refresh();
+        /* quem chega por um link como /#contato para no lugar errado depois
+           que a galeria empurra a página: reposiciona uma vez */
+        const alvo = location.hash.length > 1 && document.getElementById(location.hash.slice(1));
+        if (alvo) scrollTo({ top: alvo.getBoundingClientRect().top + scrollY - 76, behavior:'instant' });
       }
 
       /* rede de segurança: nenhuma letra pode ficar presa invisível
