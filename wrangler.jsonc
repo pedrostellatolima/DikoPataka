@@ -4,6 +4,8 @@
   "name": "dikopataka",
   "compatibility_date": "2026-09-10",
   "assets": {
-    "directory": "./"
+    "directory": "./",
+    // endereço que não existe: mostra o 404.html e responde 404
+    "not_found_handling": "404-page"
   }
 }
